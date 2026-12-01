@@ -22,6 +22,6 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: release-drafter/release-drafter@v7.10.0
+      - uses: release-drafter/release-drafter@v7.11.0
         with:
           config-name: file:.github/template/release-template.yml
